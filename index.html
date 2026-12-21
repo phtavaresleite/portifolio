@@ -4,219 +4,382 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paulo Henrique Tavares Leite - AI Software Engineer</title>
+    <title>Paulo Henrique Tavares Leite — AI Software Engineer & Web Developer [ZZZ Edition]</title>
     <meta name="description"
-        content="Portfólio de Paulo Henrique Tavares Leite, AI Software Engineer: produtos com inteligência artificial, Python, Django, React e análise de dados.">
+        content="Portfólio v2 de Paulo Henrique Tavares Leite: AI Software Engineer e desenvolvedor web de alta performance. Estilo Zenless Zone Zero.">
     <meta name="author" content="Paulo Henrique Tavares Leite">
 
-    <link rel="stylesheet" href="./src/css/reset.css">
-    <link rel="stylesheet" href="./src/css/style.css">
-    <link rel="stylesheet" href="./src/css/reponsivo.css">
-
-    <!-- Fonte do Google -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.14.0/devicon.min.css" />
-
+    <!-- Google Fonts (Rajdhani & Orbitron for ZZZ Tech HUD Style) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="./src/css/style.css">
 </head>
 
 <body>
-    <header class="cabecalho">
-        <a href="#">
-            <h1 class="logo">PH</h1>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Intro Loader -->
+    <div id="intro-loader" class="intro-loader">
+        <span>[ H.O.L.L.O.W. // SYSTEM READY ]</span>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor" class="cursor"></div>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <a href="#" class="logo">
+            <span class="logo-dot"></span>
+            <span>PAULO.TAVARES // 01</span>
         </a>
 
-        <nav class="menu">
-            <ul>
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav>
+            <ul id="main-nav" class="nav">
+                <li><a href="#works" data-i18n="nav-work">Trabalhos</a></li>
+                <li><a href="#services" data-i18n="nav-services">Serviços</a></li>
+                <li><a href="#process" data-i18n="nav-process">Processo</a></li>
+                <li><a href="#faq" data-i18n="nav-faq">FAQ</a></li>
+                <li><a href="#about" data-i18n="nav-about">Sobre</a></li>
+                <li><button id="lang-toggle" class="lang-btn">PT / EN</button></li>
                 <li>
-                    <a href="#stack">Stack</a>
-                </li>
-                <li>
-                    <a href="#projetos">Meus projetos</a>
+                    <a href="https://wa.me/5537935051388" target="_blank" class="btn-pill">
+                        <span data-i18n="nav-contact">Contato</span>
+                        <span class="btn-arrows">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                        </span>
+                    </a>
                 </li>
             </ul>
         </nav>
     </header>
 
-    <section class="home">
-        <div class="informacoes">
-            <h1>Olá! Sou Paulo Henrique</h1>
-            <p class="cargo">AI Software Engineer</p>
-            <p>Construo produtos de ponta a ponta com inteligência artificial: da API e dos dados até a interface que o usuário final usa.</p>
-            <p>Meu foco é aplicar IA a dados reais — previsão, detecção de anomalias e insights automáticos — em aplicações web completas com Python, Django e React.</p>
-            <p>Fora do código, sou entusiasta de jogos, filmes, séries e animes, sempre buscando inspiração em diferentes formas de entretenimento.</p>
+    <main id="main-content">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-status">
+                <span class="dot"></span> <span data-i18n="hero-status">ONLINE · AI Engineer & Web Specialist</span>
+            </div>
+            <h1 class="hero-title" data-i18n="hero-title">
+                Construindo apps modernos e rápidos e produtos de IA para fundadores.
+            </h1>
+            <div class="hero-bottom">
+                <p class="hero-desc" data-i18n="hero-desc">
+                    AI Software Engineer & Web Developer. Criando arquiteturas robustas em Python/Django e experiências imersivas em React & Next.js.
+                </p>
+                <div class="hero-meta">
+                    <div>
+                        <span>Localização</span>
+                        <strong>Brasil · Global</strong>
+                    </div>
+                    <div>
+                        <span>Foco</span>
+                        <strong>IA & Web Apps</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <ul class="redes-sociais">
-                <li>
-                    <a href="https://linkedin.com/in/ph-tavaresleite" title="Ir para o linkedin" target="_blank">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                </li>
+        <!-- Selected Works -->
+        <section id="works" class="works">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag" data-i18n="works-tag">// CASES DE SUCESSO</span>
+                    <h2 class="section-title" data-i18n="works-title">Trabalhos Selecionados</h2>
+                </div>
+                <p class="section-subtitle" data-i18n="works-desc">
+                    Desenvolvidos com precisão, código limpo e padrões de alta performance.
+                </p>
+            </div>
 
-                <li>
-                    <a href="https://wa.me/5537935051388" title="Enviar mensagem no Whatsapp" target="_blank">
-                        <i class="fab fa-whatsapp"></i>
-                    </a>
-                </li>
+            <div class="works-grid">
+                <!-- Panel 1: PontoAudit AI -->
+                <a href="https://ponto-audit.vercel.app/" target="_blank" rel="noopener" class="work-panel">
+                    <img src="./src/img/projetos/ponto-audit.png" alt="Captura de tela da interface da plataforma PontoAudit AI" class="work-img-bg">
+                    <div class="work-panel-top">
+                        <span class="work-num">01 / 07</span>
+                        <span class="work-tag">Next.js · Wasm</span>
+                    </div>
+                    <div class="work-content">
+                        <h3>PontoAudit AI</h3>
+                        <p>Plataforma de auditoria de ponto CLT com extração local em WebAssembly e parecer fundamentado via serverless.</p>
+                    </div>
+                </a>
 
-                <li>
-                    <a href="https://github.com/phtavaresleite" title="Ir para o GitHub" target="_blank">
-                        <i class="fab fa-github"></i>
-                    </a>
-                </li>
-            </ul>
+                <!-- Panel 2: Camargos Odontologia -->
+                <a href="https://camargos-odontologia.vercel.app/" target="_blank" rel="noopener" class="work-panel">
+                    <img src="./src/img/projetos/camargos-odontologia.png" alt="Captura de tela do site institucional Camargos Odontologia" class="work-img-bg">
+                    <div class="work-panel-top">
+                        <span class="work-num">02 / 07</span>
+                        <span class="work-tag">React · Tailwind</span>
+                    </div>
+                    <div class="work-content">
+                        <h3>Camargos Odontologia</h3>
+                        <p>Site institucional com agendamento online, tratamentos e design autoral de alto padrão.</p>
+                    </div>
+                </a>
+
+                <!-- Panel 3: Processador DP -->
+                <a href="https://github.com/phtavaresleite/pdfprocessor" target="_blank" rel="noopener" class="work-panel">
+                    <img src="./src/img/projetos/pdfprocessor.png" alt="Captura de tela da ferramenta Processador DP em Python" class="work-img-bg">
+                    <div class="work-panel-top">
+                        <span class="work-num">03 / 07</span>
+                        <span class="work-tag">Python · Automation</span>
+                    </div>
+                    <div class="work-content">
+                        <h3>Processador DP</h3>
+                        <p>Automação em Python para consolidação de holerites e espelhos de ponto em lote.</p>
+                    </div>
+                </a>
+
+                <!-- Panel 4: pdftogether -->
+                <a href="https://github.com/phtavaresleite/pdftogether" target="_blank" rel="noopener" class="work-panel">
+                    <img src="./src/img/projetos/pdftogether.png" alt="Captura de tela da aplicação web pdftogether" class="work-img-bg">
+                    <div class="work-panel-top">
+                        <span class="work-num">04 / 07</span>
+                        <span class="work-tag">Laravel · PHPUnit</span>
+                    </div>
+                    <div class="work-content">
+                        <h3>pdftogether</h3>
+                        <p>Aplicação web para upload e mesclagem de múltiplos PDFs com testes automatizados.</p>
+                    </div>
+                </a>
+
+                <!-- Panel 5: FinanceAI -->
+                <a href="https://github.com/phtavaresleite/financeAI" target="_blank" rel="noopener" class="work-panel">
+                    <img src="./src/img/projetos/financeAI.png" alt="Captura de tela do painel do SaaS FinanceAI" class="work-img-bg">
+                    <div class="work-panel-top">
+                        <span class="work-num">05 / 07</span>
+                        <span class="work-tag">Django · React</span>
+                    </div>
+                    <div class="work-content">
+                        <h3>FinanceAI</h3>
+                        <p>SaaS de gestão financeira e relatórios analíticos para pequenos negócios.</p>
+                    </div>
+                </a>
+
+                <!-- Panel 6: Hamburgueria Z -->
+                <a href="https://github.com/phtavaresleite/HamburgueriaZ" target="_blank" rel="noopener" class="work-panel">
+                    <img src="./src/img/projetos/HamburgueriaZ.png" alt="Captura de tela do aplicativo Android Hamburgueria Z" class="work-img-bg">
+                    <div class="work-panel-top">
+                        <span class="work-num">06 / 07</span>
+                        <span class="work-tag">Android · Java</span>
+                    </div>
+                    <div class="work-content">
+                        <h3>Hamburgueria Z</h3>
+                        <p>App Android nativo para pedidos com cálculo dinâmico e integração de e-mail.</p>
+                    </div>
+                </a>
+
+                <!-- Panel 7: Projeto Extensão -->
+                <a href="https://github.com/phtavaresleite/projeto_extensao" target="_blank" rel="noopener" class="work-panel">
+                    <img src="./src/img/projetos/projeto_extensao.png" alt="Captura de tela do sistema do Projeto de Extensão II" class="work-img-bg">
+                    <div class="work-panel-top">
+                        <span class="work-num">07 / 07</span>
+                        <span class="work-tag">Laravel · Cloud</span>
+                    </div>
+                    <div class="work-content">
+                        <h3>Projeto de Extensão II</h3>
+                        <p>Modernização de infraestrutura institucional com DHCP, nuvem e sistema web.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Services with Dock -->
+        <section id="services" class="services">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag" data-i18n="services-tag">// CAPACIDADES ZZZ</span>
+                    <h2 class="section-title" data-i18n="services-title">O que eu faço</h2>
+                </div>
+            </div>
+
+            <div class="services-container">
+                <div class="services-list">
+                    <div class="service-row">
+                        <div class="service-left">
+                            <span class="service-idx">01</span>
+                            <h3 data-i18n="serv-1-title">IA & Engenharia de Dados</h3>
+                        </div>
+                        <div class="service-right" data-i18n="serv-1-desc">
+                            Desenvolvendo agentes inteligentes, pipelines automatizados de documentos e modelos preditivos em Python.
+                        </div>
+                    </div>
+
+                    <div class="service-row">
+                        <div class="service-left">
+                            <span class="service-idx">02</span>
+                            <h3 data-i18n="serv-2-title">Desenvolvimento Full-Stack</h3>
+                        </div>
+                        <div class="service-right" data-i18n="serv-2-desc">
+                            Construindo APIs escaláveis e aplicações frontend ultrarrápidas com React e Next.js.
+                        </div>
+                    </div>
+
+                    <div class="service-row">
+                        <div class="service-left">
+                            <span class="service-idx">03</span>
+                            <h3 data-i18n="serv-3-title">UI/UX & Arquitetura</h3>
+                        </div>
+                        <div class="service-right" data-i18n="serv-3-desc">
+                            Projetando interfaces de alto padrão e arquiteturas de sistema robustas com rigorosa atenção aos detalhes.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-dock">
+                    <img src="./src/img/projetos/ponto-audit.png" alt="Prévia visual do serviço de IA e Engenharia de Dados" class="dock-img active">
+                    <img src="./src/img/projetos/financeAI.png" alt="Prévia visual do serviço de Desenvolvimento Full-Stack" class="dock-img">
+                    <img src="./src/img/projetos/camargos-odontologia.png" alt="Prévia visual do serviço de UI/UX e Arquitetura" class="dock-img">
+                    <div id="dock-counter" class="dock-counter">01 / 03</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Bento Grid -->
+        <section id="process" class="process">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag" data-i18n="process-tag">// PROTOCOLO DE EXECUÇÃO</span>
+                    <h2 class="section-title" data-i18n="process-title">Como construo produtos</h2>
+                </div>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-box">
+                    <span class="bento-num">01 / 02</span>
+                    <div class="bento-content">
+                        <h3 data-i18n="proc-1-title">Descoberta & Escopo</h3>
+                        <p data-i18n="proc-1-desc">Análise profunda de requisitos de negócio, viabilidade técnica e planejamento de arquitetura limpa.</p>
+                    </div>
+                </div>
+                <div class="bento-box img-box">
+                    <img src="./src/img/projetos/ponto-audit.png" alt="Diagrama de arquitetura e escopo de projeto">
+                </div>
+                <div class="bento-box img-box">
+                    <img src="./src/img/projetos/financeAI.png" alt="Interface de código e desenvolvimento em execução">
+                </div>
+                <div class="bento-box">
+                    <span class="bento-num">02 / 02</span>
+                    <div class="bento-content">
+                        <h3 data-i18n="proc-2-title">Código & Craft</h3>
+                        <p data-i18n="proc-2-desc">Escrevendo código rigoroso com testes automatizados, alta performance e excelente estética visual.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag" data-i18n="faq-tag">// FAQ & BANCO DE DADOS</span>
+                    <h2 class="section-title" data-i18n="faq-title">Perguntas respondidas</h2>
+                </div>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq1">
+                        <span data-i18n="faq-q1">Qual é a sua stack principal?</span>
+                        <span class="faq-pm">+</span>
+                    </button>
+                    <div id="faq1" class="faq-answer">
+                        <div class="faq-answer-inner" data-i18n="faq-a1">
+                            Especializo-me em Python, Django, FastAPI, React, Next.js, TypeScript e Tailwind CSS, com foco em alta performance e código limpo.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq2">
+                        <span data-i18n="faq-q2">Você está disponível para projetos freelance?</span>
+                        <span class="faq-pm">+</span>
+                    </button>
+                    <div id="faq2" class="faq-answer">
+                        <div class="faq-answer-inner" data-i18n="faq-a2">
+                            Sim, estou atualmente disponível para projetos selecionados de freela, integração de IA e desenvolvimento web full-stack.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq3">
+                        <span data-i18n="faq-q3">Como podemos começar a trabalhar juntos?</span>
+                        <span class="faq-pm">+</span>
+                    </button>
+                    <div id="faq3" class="faq-answer">
+                        <div class="faq-answer-inner" data-i18n="faq-a3">
+                            Você pode entrar em contato diretamente via WhatsApp ou LinkedIn para discutirmos o escopo, cronograma e objetivos do seu projeto.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-tag" data-i18n="about-tag">// IDENTIFICAÇÃO DO OPERADOR</span>
+                    <h2 data-i18n="about-title">Projetando e construindo produtos com cuidado.</h2>
+                    <p data-i18n="about-desc">
+                        Sou Paulo Henrique Tavares Leite, AI Software Engineer apaixonado por código limpo, aplicações web de alta performance e experiências de usuário intuitivas.
+                    </p>
+                    <div class="tech-pills">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>React</span>
+                        <span>Next.js</span>
+                        <span>TypeScript</span>
+                        <span>Tailwind</span>
+                        <span>WebAssembly</span>
+                    </div>
+                </div>
+                <div class="about-img-wrap">
+                    <!-- Retrato oficial de Paulo Henrique -->
+                    <img src="./src/img/foto-paulo.png" alt="Retrato ilustrado de Paulo Henrique sobre fundo laranja" class="about-img about-img-primary">
+                    <img src="" alt="" class="about-img about-img-secondary">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <h2 class="footer-title" data-i18n="footer-title">Vamos construir algo incrível juntos.</h2>
+            
+            <div id="footer-name-mask" class="footer-name-mask"></div>
+
+            <a href="https://wa.me/5537935051388" target="_blank" class="btn-pill" style="font-size: 1.1rem; padding: 1rem 2rem;">
+                <span data-i18n="nav-contact">Contato via WhatsApp</span>
+                <span class="btn-arrows">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                </span>
+            </a>
         </div>
-    </section>
-
-    <section class="stack" id="stack">
-        <h2 class="titulo">
-            STACK &amp; IA
-        </h2>
-
-        <div class="grupos-stack">
-            <div class="grupo">
-                <h3><i class="fas fa-brain"></i> IA &amp; Dados</h3>
-                <ul class="tags">
-                    <li>IA aplicada a dados</li>
-                    <li>Previsão de fluxo de caixa</li>
-                    <li>Detecção de anomalias</li>
-                    <li>Insights automáticos</li>
-                    <li>Pandas · NumPy</li>
-                </ul>
-            </div>
-
-            <div class="grupo">
-                <h3><i class="fas fa-server"></i> Backend</h3>
-                <ul class="tags">
-                    <li>Python</li>
-                    <li>Django · DRF</li>
-                    <li>APIs REST · JWT</li>
-                    <li>PHP · Laravel</li>
-                    <li>PostgreSQL · MySQL</li>
-                </ul>
-            </div>
-
-            <div class="grupo">
-                <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
-                <ul class="tags">
-                    <li>React</li>
-                    <li>TypeScript</li>
-                    <li>Vite</li>
-                    <li>TailwindCSS</li>
-                    <li>HTML · CSS</li>
-                </ul>
-            </div>
-
-            <div class="grupo">
-                <h3><i class="fas fa-toolbox"></i> Prática &amp; Entrega</h3>
-                <ul class="tags">
-                    <li>Docker</li>
-                    <li>Git</li>
-                    <li>Testes automatizados</li>
-                    <li>Automação de processos</li>
-                    <li>Android nativo</li>
-                </ul>
+        <div class="footer-bottom">
+            <p data-i18n="footer-rights">&copy; 2026 Paulo Henrique Tavares Leite. Todos os direitos reservados.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/phtavaresleite" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/ph-tavaresleite" target="_blank">LinkedIn</a>
+                <a href="https://wa.me/5537935051388" target="_blank">WhatsApp</a>
             </div>
         </div>
-    </section>
-
-    <section class="projetos" id="projetos">
-        <h2 class="titulo">
-            MEUS PROJETOS
-        </h2>
-
-        <div class="conteiner-projetos">
-            <div class="projeto ativo">
-                <a href="https://ponto-audit.vercel.app/" target="_blank" rel="noopener">
-                    <img src="./src/img/projetos/ponto-audit.png" alt="PontoAudit AI - Plataforma de auditoria de ponto CLT com WebAssembly">
-                    <h3>PontoAudit AI</h3>
-                    <div class="informacoes-projeto">
-                        <p>Plataforma de auditoria de ponto CLT: importa PDFs de folha de ponto (200+ páginas) com extração 100% local em WebAssembly e emite parecer fundamentado na CLT via serverless.</p>
-                        <p class="tech">Next.js · WebAssembly · IA · Vercel</p>
-                        <p>🔗 Ver no site</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="projeto ativo">
-                <a href="https://camargos-odontologia.vercel.app/" target="_blank" rel="noopener">
-                    <img src="./src/img/projetos/camargos-odontologia.png" alt="Camargos Odontologia - Site institucional com agendamento online">
-                    <h3>Camargos Odontologia</h3>
-                    <div class="informacoes-projeto">
-                        <p>Site institucional de clínica odontológica com agendamento online, tratamentos, diferenciais e design autoral, responsivo e publicado na Vercel.</p>
-                        <p class="tech">Next.js · React · TypeScript · Tailwind</p>
-                        <p>🔗 Ver no site</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="projeto ativo">
-                <a href="https://github.com/phtavaresleite/financeAI" target="_blank" rel="noopener">
-                    <img src="./src/img/projetos/financeAI.png" alt="financeAI - SaaS de gestão financeira com inteligência artificial">
-                    <h3>FinanceAI</h3>
-                    <div class="informacoes-projeto">
-                        <p>SaaS de gestão financeira com IA: previsão de fluxo de caixa, detecção de anomalias e insights automáticos para pequenos negócios.</p>
-                        <p class="tech">Python · Django · React · IA</p>
-                        <p>🔗 Ver no GitHub</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="projeto ativo">
-                <a href="https://github.com/phtavaresleite/pdfprocessor" target="_blank" rel="noopener">
-                    <img src="./src/img/projetos/pdfprocessor.png" alt="pdfprocessor - Gerador de PDF consolidado de holerites e espelho de ponto">
-                    <h3>Processador DP</h3>
-                    <div class="informacoes-projeto">
-                        <p>Automação em Python que monta um PDF consolidado com espelho de ponto e holerites de cada funcionário, com processamento paralelo.</p>
-                        <p class="tech">Python · pypdf · pdfplumber · Tkinter</p>
-                        <p>🔗 Ver no GitHub</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="projeto ativo">
-                <a href="https://github.com/phtavaresleite/HamburgueriaZ" target="_blank" rel="noopener">
-                    <img src="./src/img/projetos/HamburgueriaZ.png" alt="HamburgueriaZ - App Android para pedidos de hambúrguer">
-                    <h3>HamburgueriaZ</h3>
-                    <div class="informacoes-projeto">
-                        <p>App Android nativo em Java para pedidos de hambúrguer, com cálculo automático de preços e envio do pedido por e-mail.</p>
-                        <p class="tech">Java · Android SDK · Material Design</p>
-                        <p>🔗 Ver no GitHub</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="projeto">
-                <a href="https://github.com/phtavaresleite/pdftogether" target="_blank" rel="noopener">
-                    <img src="./src/img/projetos/pdftogether.png" alt="pdftogether - Aplicação Laravel para upload e mesclagem de PDFs">
-                    <h3>pdftogether</h3>
-                    <div class="informacoes-projeto">
-                        <p>Aplicação Laravel para upload e mesclagem de múltiplos PDFs em um único arquivo, com serviço dedicado e testes PHPUnit.</p>
-                        <p class="tech">Laravel · PHP · Blade · PHPUnit</p>
-                        <p>🔗 Ver no GitHub</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="projeto">
-                <a href="https://github.com/phtavaresleite/projeto_extensao" target="_blank" rel="noopener">
-                    <img src="./src/img/projetos/projeto_extensao.png" alt="Projeto de Extensão II - Engenharia de Software">
-                    <h3>Projeto de Extensão II</h3>
-                    <div class="informacoes-projeto">
-                        <p>Solução para modernizar a infraestrutura de uma instituição: rede com DHCP, armazenamento em nuvem e sistema web para otimizar processos.</p>
-                        <p class="tech">Laravel · MySQL · Rede · Cloud</p>
-                        <p>🔗 Ver no GitHub</p>
-                    </div>
-                </a>
-            </div>
-        </div>
-
-        <button class="btn-mostrar-projetos">Mostrar Mais</button>
-    </section>
+    </footer>
 
     <script src="./src/js/index.js"></script>
 </body>
