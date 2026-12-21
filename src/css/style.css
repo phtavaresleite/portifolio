@@ -658,6 +658,13 @@ main {
   .bento-grid {
     grid-template-columns: 1fr;
   }
+  .bento-box {
+    padding: 1.5rem;
+    min-height: auto;
+  }
+  .bento-content h3 {
+    font-size: 1.5rem;
+  }
 }
 
 .bento-box {
@@ -754,7 +761,7 @@ main {
 }
 
 .faq-item.open .faq-answer {
-  max-height: 200px;
+  max-height: 600px;
 }
 
 .faq-item.open .faq-pm {
