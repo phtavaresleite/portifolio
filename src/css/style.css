@@ -245,7 +245,15 @@ body {
 
 .nav .btn-pill {
   color: var(--paper);
+  background-color: var(--ink);
   background-image: none;
+  background-size: 0;
+}
+
+.nav .btn-pill:hover {
+  color: var(--white);
+  background-color: var(--acc);
+  background-size: 0;
 }
 
 .nav .lang-btn {
