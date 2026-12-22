@@ -245,15 +245,7 @@ body {
 
 .nav .btn-pill {
   color: var(--paper);
-  background-color: var(--ink);
   background-image: none;
-  background-size: 0;
-}
-
-.nav .btn-pill:hover {
-  color: var(--white);
-  background-color: var(--acc);
-  background-size: 0;
 }
 
 .nav .lang-btn {
@@ -492,9 +484,7 @@ main {
 }
 
 .work-tag {
-  background: var(--surface);
-  color: var(--text);
-  border: 1px solid var(--line);
+  background: var(--white);
   padding: 0.35rem 0.85rem;
   border-radius: 999px;
   font-size: 0.75rem;
@@ -670,10 +660,26 @@ main {
   }
   .bento-box {
     padding: 1.5rem;
-    min-height: auto;
+    min-height: 280px;
   }
-  .bento-content h3 {
-    font-size: 1.5rem;
+  .service-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 2rem 0;
+  }
+  .service-left {
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  .service-right {
+    max-width: 100%;
+  }
+  .service-row h3 {
+    font-size: clamp(1.8rem, 6vw, 2.5rem);
+  }
+  .faq-question {
+    font-size: 1.4rem;
   }
 }
 
@@ -771,7 +777,7 @@ main {
 }
 
 .faq-item.open .faq-answer {
-  max-height: 600px;
+  max-height: 200px;
 }
 
 .faq-item.open .faq-pm {

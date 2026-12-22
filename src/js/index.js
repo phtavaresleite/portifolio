@@ -105,7 +105,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // 10. Split Footer Name into Letters
   const nameMask = document.getElementById("footer-name-mask");
   if (nameMask) {
-    const nameStr = "PAULO TAVARES";
+    const nameStr = "PAULO TAVARES LEITE";
     nameMask.innerHTML = "";
     [...nameStr].forEach((char, idx) => {
       const span = document.createElement("span");
@@ -207,6 +207,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "nav-faq": "FAQ",
       "nav-about": "About",
       "nav-contact": "Get in touch",
+      "hero-status": "Available for work · Freelance & Projects",
       "hero-title": "Building fast modern apps and AI products for founders and teams.",
       "hero-desc": "AI Software Engineer & Web Developer. Crafting robust backend architectures in Python/Django and immersive frontend experiences in React & Next.js.",
       "btn-work": "Explore works",
@@ -251,6 +252,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "nav-faq": "FAQ",
       "nav-about": "Sobre",
       "nav-contact": "Contato",
+      "hero-status": "Disponível para projetos · Freelancer & Apps",
       "hero-title": "Construindo apps modernos e rápidos e produtos de IA para fundadores.",
       "hero-desc": "AI Software Engineer & Web Developer. Criando arquiteturas robustas em Python/Django e experiências imersivas em React & Next.js.",
       "btn-work": "Explorar projetos",
