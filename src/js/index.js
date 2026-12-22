@@ -105,7 +105,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // 10. Split Footer Name into Letters
   const nameMask = document.getElementById("footer-name-mask");
   if (nameMask) {
-    const nameStr = "PAULO TAVARES LEITE";
+    const nameStr = "PAULO TAVARES";
     nameMask.innerHTML = "";
     [...nameStr].forEach((char, idx) => {
       const span = document.createElement("span");
